@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How often is a scan hint right? | NU9 note encryption</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f4f4ef; color: #172d31; font: 17px/1.55 system-ui, sans-serif }
+  main { max-width: 820px; margin: auto; padding: 40px clamp(18px,5vw,62px) 65px; background: white }
+  header { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap;
+           border-bottom: 2px solid #135f54; padding-bottom: 12px; color: #135f54;
+           font-size: .8rem; font-weight: 650; letter-spacing: .03em }
+  h1, h2 { line-height: 1.15; letter-spacing: -.035em }
+  h1 { font-size: clamp(2rem,5vw,3rem); margin-bottom: .5em }
+  h2 { font-size: 1.35rem; margin-top: 1.7em }
+  a { color: #095d52 }
+  .fine { font-size: .88rem; color: #465e63 }
+  table { margin: 1rem 0; width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+  td, th { padding: .75em .55em; border-bottom: 1px solid #ccdad8; text-align: right; font-size: .91rem }
+  th:first-child { text-align: left }
+  thead { background: #1c4242; color: white }
+  section { background: #eff6f3; padding: 19px; border-top: 3px solid #0d675a }
+  select { display: block; margin: .6rem 0 1.2rem; padding: .45rem;
+           background: white; border: 1px solid #436562; color: inherit; font: inherit; max-width: 100% }
+  output { display: block; margin-top: .8rem; font-weight: 650; font-variant-numeric: tabular-nums }
+  meter { display: block; width: 100%; height: 1.2rem; accent-color: #135f54 }
+  @media(max-width:520px) { body { font-size: 16px } td, th { padding: .65em .3em; font-size: .8rem } }
+</style>
+</head>
+<body>
+<main>
+<header><span>NU9 note encryption</span><span>First payments</span></header>
+<h1>How often is a scan hint right?</h1>
+<p>A wallet checked 1,024 different notes against 32 addresses. A one-byte hint reduced the number of ML-KEM trials to 177. Only 32 of those trials recovered a note.</p>
+<table>
+<thead><tr><th scope="col">Scan</th><th scope="col">Trials</th><th scope="col">Receipts</th><th scope="col">False hints</th></tr></thead>
+<tbody>
+<tr><th scope="row">Separate keys</th><td>32,768</td><td>32</td><td>No hint</td></tr>
+<tr><th scope="row">One byte</th><td>177</td><td>32</td><td>145</td></tr>
+<tr><th scope="row">Two bytes</th><td>32</td><td>32</td><td>0</td></tr>
+<tr><th scope="row">Shared key</th><td>1,024</td><td>32</td><td>No hint</td></tr>
+</tbody>
+</table>
+<p class="fine">These counts come from the <a href="../evidence/run.json">encrypted test records</a>. The separate and shared key layouts have no hint to score. A trial counts one ML-KEM decapsulation.</p>
+<h2>What if a payment to this address is rare?</h2>
+<p>The two-byte filter had no false matches in this sample. In a separate model it had 532 false matches across 33,521,664 unrelated address and note pairs. With enough traffic, even a small false match rate matters.</p>
+<section>
+<label for="rate">Assumed frequency of a payment to one address</label>
+<select id="rate">
+  <option value="1024">1 in 1,024 notes</option>
+  <option value="10000">1 in 10,000 notes</option>
+  <option value="100000">1 in 100,000 notes</option>
+  <option value="1000000" selected>1 in 1,000,000 notes</option>
+</select>
+<div aria-live="polite">
+  <output id="one" for="rate">One byte · 0.026% of matches are true</output>
+  <meter min="0" max="100" id="barOne" aria-labelledby="one" value="0.026"></meter>
+  <output id="two" for="rate">Two bytes · 6.15% of matches are true</output>
+  <meter min="0" max="100" id="barTwo" aria-labelledby="two" value="6.15"></meter>
+</div>
+</section>
+<p class="fine">The model assumes every real payment matches and each unrelated note matches with probability 1 / 2<sup>b</sup> for a b-bit hint. At one payment per N notes, the expected share of true matches is 1 / (1 + (N − 1) / 2<sup>b</sup>). These frequencies are examples.</p>
+<h2>Who can make the same shortlist?</h2>
+<p>The public address gives an observer a key fingerprint. The test also supplies the classical agreement result for each record. With both inputs, the observer chose the same address and note pairs as the wallet, without receiving the ML-KEM secret key. The test does not show that an address alone reveals those pairs.</p>
+<p><a href="method.md">Read the method</a> · <a href="../evidence/collisions.json">Check the model output</a></p>
+</main>
+<script>
+  const rate = document.getElementById('rate');
+  function display() {
+    const n = Number(rate.value);
+    for (const [bits, name, out, bar] of [
+      [8, 'One byte', 'one', 'barOne'],
+      [16, 'Two bytes', 'two', 'barTwo']
+    ]) {
+      const percent = 100 / (1 + (n - 1) / 2 ** bits);
+      const rounded = percent.toFixed(percent < 0.1 ? 3 : 2);
+      document.getElementById(out).textContent = name + ' · ' + rounded + '% of matches are true';
+      document.getElementById(bar).value = percent;
+    }
+  }
+  rate.addEventListener('change', display);
+  display();
+</script>
+</body>
+</html>
