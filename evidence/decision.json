@@ -1,0 +1,19 @@
+{
+  "input_sha256": "4dbfdbc33f4f71d120fced783c6be2f7bd9c5c53c4588cd71c36ea28703ca155",
+  "matched_receipts": 32,
+  "trials": {
+    "separate": 32768,
+    "hint8": 177,
+    "hint16": 32,
+    "shared": 1024
+  },
+  "false_matches": {
+    "hint8": 145,
+    "hint16": 0
+  },
+  "sender_recovered": {
+    "unchanged": 0,
+    "extended": 32,
+    "wrapped": 32
+  }
+}

@@ -1,0 +1,28 @@
+test_all_five_batches (test_decision.Grouping.test_all_five_batches) ... ok
+test_packet_lengths_and_slot_mapping (test_decision.Grouping.test_packet_lengths_and_slot_mapping) ... ok
+test_ciphertext_sizes_and_authentication (test_decision.Receipts.test_ciphertext_sizes_and_authentication) ... ok
+test_colliding_hints_keep_all_receipts (test_decision.Receipts.test_colliding_hints_keep_all_receipts) ... ok
+test_esk_and_commitment_checked (test_decision.Receipts.test_esk_and_commitment_checked) ... ok
+test_first_contacts (test_decision.Receipts.test_first_contacts) ... ok
+test_header_and_note_corruption (test_decision.Receipts.test_header_and_note_corruption) ... ok
+test_measured_shortlists (test_decision.Receipts.test_measured_shortlists) ... ok
+test_memo_key_is_in_note (test_decision.Receipts.test_memo_key_is_in_note) ... ok
+test_observer_and_scanner_predicate (test_decision.Receipts.test_observer_and_scanner_predicate) ... ok
+test_published_vectors (test_decision.Receipts.test_published_vectors) ... ok
+test_recovery_layouts_and_wrong_viewer (test_decision.Receipts.test_recovery_layouts_and_wrong_viewer) ... ok
+test_roster_gap_and_retry (test_decision.Receipts.test_roster_gap_and_retry) ... ok
+test_sender_recovery_can_succeed_for_mismatched_recipient_keys (test_decision.Receipts.test_sender_recovery_can_succeed_for_mismatched_recipient_keys) ... ok
+test_tampered_hint (test_decision.Receipts.test_tampered_hint) ... ok
+test_uniform_input_fields (test_decision.Receipts.test_uniform_input_fields) ... ok
+test_wrong_component_is_rejected (test_decision.Receipts.test_wrong_component_is_rejected) ... ok
+test_collision_model (test_decision.Reports.test_collision_model) ... ok
+test_generator_preserves_existing_directory (test_decision.Reports.test_generator_preserves_existing_directory) ... ok
+test_reject_different_records_even_when_counts_match (test_decision.Reports.test_reject_different_records_even_when_counts_match) ... ok
+test_reject_inconsistent_measurements (test_decision.Reports.test_reject_inconsistent_measurements) ... ok
+test_reject_mixed_datasets (test_decision.Reports.test_reject_mixed_datasets) ... ok
+test_saved_cross_language_comparison (test_decision.Reports.test_saved_cross_language_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 18.217s
+
+OK

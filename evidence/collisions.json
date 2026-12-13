@@ -1,0 +1,26 @@
+{
+  "8": {
+    "true_pairs": 32768,
+    "negative_pairs": 33521664,
+    "false_matches": 130964,
+    "ideal_expected_false": 130944.0,
+    "batches_with_zero_false": 0,
+    "batches": 1024,
+    "median_false": 128.0,
+    "false_rate": 0.003906846629093353,
+    "sample_precision": 0.20013192289839493,
+    "ideal_precision_if_one_true_in_1000000": 0.00025593473664215627
+  },
+  "16": {
+    "true_pairs": 32768,
+    "negative_pairs": 33521664,
+    "false_matches": 532,
+    "ideal_expected_false": 511.5,
+    "batches_with_zero_false": 634,
+    "batches": 1024,
+    "median_false": 0.0,
+    "false_rate": 1.5870333883186705e-05,
+    "sample_precision": 0.984024024024024,
+    "ideal_precision_if_one_true_in_1000000": 0.061505253229598274
+  }
+}

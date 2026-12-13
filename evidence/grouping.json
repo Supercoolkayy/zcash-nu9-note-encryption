@@ -1,0 +1,78 @@
+{
+  "two_to_one": {
+    "outputs": 2,
+    "distinct_addresses": 1,
+    "per_output_bytes": 2570,
+    "grouped_bytes": 1484,
+    "kem_bytes_saved": 1088,
+    "index_bytes": 2,
+    "net_bytes_saved": 1086,
+    "visible_slot_indices": [
+      0,
+      0
+    ],
+    "recovered_per_layout": 2
+  },
+  "two_to_two": {
+    "outputs": 2,
+    "distinct_addresses": 2,
+    "per_output_bytes": 2570,
+    "grouped_bytes": 2572,
+    "kem_bytes_saved": 0,
+    "index_bytes": 2,
+    "net_bytes_saved": -2,
+    "visible_slot_indices": [
+      0,
+      1
+    ],
+    "recovered_per_layout": 2
+  },
+  "four_to_one": {
+    "outputs": 4,
+    "distinct_addresses": 1,
+    "per_output_bytes": 5138,
+    "grouped_bytes": 1878,
+    "kem_bytes_saved": 3264,
+    "index_bytes": 4,
+    "net_bytes_saved": 3260,
+    "visible_slot_indices": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "recovered_per_layout": 4
+  },
+  "four_to_two": {
+    "outputs": 4,
+    "distinct_addresses": 2,
+    "per_output_bytes": 5138,
+    "grouped_bytes": 2966,
+    "kem_bytes_saved": 2176,
+    "index_bytes": 4,
+    "net_bytes_saved": 2172,
+    "visible_slot_indices": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "recovered_per_layout": 4
+  },
+  "four_to_four": {
+    "outputs": 4,
+    "distinct_addresses": 4,
+    "per_output_bytes": 5138,
+    "grouped_bytes": 5142,
+    "kem_bytes_saved": 0,
+    "index_bytes": 4,
+    "net_bytes_saved": -4,
+    "visible_slot_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "recovered_per_layout": 4
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "input_sha256": "4dbfdbc33f4f71d120fced783c6be2f7bd9c5c53c4588cd71c36ea28703ca155",
+  "records": 1024,
+  "addresses_per_wallet": 32,
+  "distinct_receivers": 1024,
+  "rounds": 3,
+  "environment": [
+    "3.12.16",
+    "50.0.0",
+    "Linux",
+    "x86_64"
+  ],
+  "controls": {
+    "Orchard_encryption_and_recovery": 10,
+    "Ironwood_rcm_and_cmx": 10
+  },
+  "common_python_pallas_seconds": 8.240256501001568,
+  "pair_tests": {
+    "hint8": {
+      "total_pairs": 32768,
+      "target_pairs": 32,
+      "matching_pairs": 177,
+      "wallet_pairs_only": 0,
+      "observer_pairs_only": 0,
+      "true_matches": 32,
+      "false_matches": 145,
+      "missed": 0,
+      "precision": 0.1807909604519774,
+      "false_match_rate": 0.004429374389051809,
+      "distinct_prefixes": 30
+    },
+    "hint16": {
+      "total_pairs": 32768,
+      "target_pairs": 32,
+      "matching_pairs": 32,
+      "wallet_pairs_only": 0,
+      "observer_pairs_only": 0,
+      "true_matches": 32,
+      "false_matches": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "false_match_rate": 0.0,
+      "distinct_prefixes": 32
+    }
+  },
+  "scan": {
+    "1": {
+      "separate": {
+        "mlkem_trials": 1024,
+        "recovered": 1,
+        "missed_if_only_listed": 31,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.049365398997906595,
+          0.050028443001792766,
+          0.04922522000197205
+        ],
+        "median_seconds": 0.049365398997906595
+      },
+      "hint8": {
+        "mlkem_trials": 3,
+        "recovered": 1,
+        "missed_if_only_listed": 31,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1221,
+        "seconds": [
+          0.0014553219989466015,
+          0.001419839001755463,
+          0.0013824140005453955
+        ],
+        "median_seconds": 0.001419839001755463
+      },
+      "hint16": {
+        "mlkem_trials": 1,
+        "recovered": 1,
+        "missed_if_only_listed": 31,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1222,
+        "seconds": [
+          0.0013820029998896644,
+          0.0013686240017705131,
+          0.0014996179997979198
+        ],
+        "median_seconds": 0.0013820029998896644
+      },
+      "shared": {
+        "mlkem_trials": 1024,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.04907956299939542,
+          0.049255144000198925,
+          0.05029757300144411
+        ],
+        "median_seconds": 0.049255144000198925
+      }
+    },
+    "8": {
+      "separate": {
+        "mlkem_trials": 8192,
+        "recovered": 8,
+        "missed_if_only_listed": 24,
+        "address_keys": 8,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.3901035969975055,
+          0.3903674499997578,
+          0.390153462998569
+        ],
+        "median_seconds": 0.390153462998569
+      },
+      "hint8": {
+        "mlkem_trials": 44,
+        "recovered": 8,
+        "missed_if_only_listed": 24,
+        "address_keys": 8,
+        "epk_kem_hint_note_bytes": 1221,
+        "seconds": [
+          0.0034891729992523324,
+          0.0033688340008666273,
+          0.0034351419999438804
+        ],
+        "median_seconds": 0.0034351419999438804
+      },
+      "hint16": {
+        "mlkem_trials": 8,
+        "recovered": 8,
+        "missed_if_only_listed": 24,
+        "address_keys": 8,
+        "epk_kem_hint_note_bytes": 1222,
+        "seconds": [
+          0.0017987719984375872,
+          0.0016930749989114702,
+          0.0018050510007014964
+        ],
+        "median_seconds": 0.0017987719984375872
+      },
+      "shared": {
+        "mlkem_trials": 1024,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.04911930200250936,
+          0.04944063899893081,
+          0.05031965500165825
+        ],
+        "median_seconds": 0.04944063899893081
+      }
+    },
+    "32": {
+      "separate": {
+        "mlkem_trials": 32768,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 32,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          1.5720213019994844,
+          1.6048933419988316,
+          1.5877611530013382
+        ],
+        "median_seconds": 1.5877611530013382,
+        "commitment_checks": 32,
+        "validation_seconds": 1.3931072759987728
+      },
+      "hint8": {
+        "mlkem_trials": 177,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 32,
+        "epk_kem_hint_note_bytes": 1221,
+        "seconds": [
+          0.010006563999922946,
+          0.009814357999857748,
+          0.016509334000147646
+        ],
+        "median_seconds": 0.010006563999922946,
+        "commitment_checks": 32,
+        "validation_seconds": 0.9398202569973364
+      },
+      "hint16": {
+        "mlkem_trials": 32,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 32,
+        "epk_kem_hint_note_bytes": 1222,
+        "seconds": [
+          0.003020877000381006,
+          0.002904013999796007,
+          0.00300733800031594
+        ],
+        "median_seconds": 0.00300733800031594,
+        "commitment_checks": 32,
+        "validation_seconds": 0.9457078519990318
+      },
+      "shared": {
+        "mlkem_trials": 1024,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.04912880600022618,
+          0.049143337997520575,
+          0.053037854999274714
+        ],
+        "median_seconds": 0.049143337997520575,
+        "commitment_checks": 32,
+        "validation_seconds": 0.9617302120022941
+      }
+    },
+    "128": {
+      "separate": {
+        "mlkem_trials": 131072,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 128,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          6.318012919000466,
+          6.4156762970014825,
+          6.497000002000277
+        ],
+        "median_seconds": 6.4156762970014825
+      },
+      "hint8": {
+        "mlkem_trials": 587,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 128,
+        "epk_kem_hint_note_bytes": 1221,
+        "seconds": [
+          0.030180459001712734,
+          0.030292264997115126,
+          0.03237824400275713
+        ],
+        "median_seconds": 0.030292264997115126
+      },
+      "hint16": {
+        "mlkem_trials": 34,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 128,
+        "epk_kem_hint_note_bytes": 1222,
+        "seconds": [
+          0.0031171000009635463,
+          0.0030486979994748253,
+          0.003173934001097223
+        ],
+        "median_seconds": 0.0031171000009635463
+      },
+      "shared": {
+        "mlkem_trials": 1024,
+        "recovered": 32,
+        "missed_if_only_listed": 0,
+        "address_keys": 1,
+        "epk_kem_hint_note_bytes": 1220,
+        "seconds": [
+          0.05060818199854111,
+          0.05109633699976257,
+          0.052545395999914035
+        ],
+        "median_seconds": 0.05109633699976257
+      }
+    }
+  },
+  "outgoing_sha256": "81b88f6672f02849c330836d16af3147dedcf56f00448a5c830ffbbe4a63aac7",
+  "outgoing": {
+    "unchanged": {
+      "eligible": 32,
+      "recovered": 0,
+      "wrong_ovk_rejected": 32,
+      "bytes": 80
+    },
+    "extended": {
+      "eligible": 32,
+      "recovered": 32,
+      "wrong_ovk_rejected": 32,
+      "bytes": 112
+    },
+    "wrapped": {
+      "eligible": 32,
+      "recovered": 32,
+      "wrong_ovk_rejected": 32,
+      "bytes": 80
+    }
+  },
+  "record_and_address_pairs": [
+    [
+      19,
+      10
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      28,
+      5
+    ],
+    [
+      83,
+      14
+    ],
+    [
+      128,
+      0
+    ],
+    [
+      173,
+      22
+    ],
+    [
+      256,
+      31
+    ],
+    [
+      268,
+      21
+    ],
+    [
+      270,
+      24
+    ],
+    [
+      323,
+      1
+    ],
+    [
+      329,
+      3
+    ],
+    [
+      352,
+      17
+    ],
+    [
+      354,
+      12
+    ],
+    [
+      380,
+      19
+    ],
+    [
+      386,
+      9
+    ],
+    [
+      466,
+      16
+    ],
+    [
+      470,
+      4
+    ],
+    [
+      481,
+      18
+    ],
+    [
+      605,
+      8
+    ],
+    [
+      610,
+      11
+    ],
+    [
+      611,
+      6
+    ],
+    [
+      630,
+      13
+    ],
+    [
+      670,
+      29
+    ],
+    [
+      687,
+      23
+    ],
+    [
+      742,
+      27
+    ],
+    [
+      779,
+      25
+    ],
+    [
+      797,
+      28
+    ],
+    [
+      807,
+      7
+    ],
+    [
+      935,
+      20
+    ],
+    [
+      939,
+      30
+    ],
+    [
+      984,
+      15
+    ],
+    [
+      1010,
+      2
+    ]
+  ]
+}
