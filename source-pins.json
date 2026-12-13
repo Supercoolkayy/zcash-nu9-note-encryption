@@ -1,0 +1,38 @@
+{
+  "zcash/zcash-test-vectors": {
+    "revision": "6fe718fb64a26cfb78fd13324bcca545dec26fd9",
+    "paths": [
+      "zcash_test_vectors/orchard/iso_pallas.py",
+      "zcash_test_vectors/orchard/pallas.py",
+      "zcash_test_vectors/orchard/group_hash.py",
+      "zcash_test_vectors/orchard/sinsemilla.py",
+      "zcash_test_vectors/orchard/commitments.py",
+      "zcash_test_vectors/orchard/utils.py",
+      "zcash_test_vectors/sapling/jubjub.py",
+      "zcash_test_vectors/utils.py",
+      "test-vectors/json/orchard_note_encryption.json",
+      "LICENSE-MIT"
+    ]
+  },
+  "zcash/orchard": {
+    "revision": "02fdc586271ee0f96b2df39d79913d3a38657e68",
+    "paths": [
+      "src/test_vectors/keys.rs",
+      "src/note.rs",
+      "src/note_encryption.rs",
+      "LICENSE-MIT"
+    ]
+  },
+  "zcash/zips": {
+    "revision": "22db6bef93e20ac7863da424ae08a020a546978b",
+    "paths": [
+      "zips/zip-0231.md"
+    ]
+  },
+  "zcash/zcash_note_encryption": {
+    "revision": "ad36d8a7ebc7ff7dac2c8b570b300beecf300e31",
+    "paths": [
+      "src/lib.rs"
+    ]
+  }
+}

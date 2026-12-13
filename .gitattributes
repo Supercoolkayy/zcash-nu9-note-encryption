@@ -1,0 +1,4 @@
+* text=auto eol=lf
+zcash_test_vectors/** linguist-vendored
+fixtures/** linguist-generated
+evidence/** linguist-generated
